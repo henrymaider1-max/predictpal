@@ -1,4 +1,805 @@
 {
-  "updated_at": "2026-12-02T00:30:29.620211+00:00",
-  "opportunities": []
+  "updated_at": "2026-12-02T21:56:56.074707+00:00",
+  "opportunities": [
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Stephen Smith win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-stephen-smith-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Stephen Smith win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-stephen-smith-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will Venezuela announce a presidential election before 2027?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Tulsi Gabbard win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-tulsi-gabbard-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Tulsi Gabbard win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-tulsi-gabbard-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will Venezuela announce a presidential election before 2027?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Tim Walz win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-tim-walz-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Tim Walz win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-tim-walz-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will Venezuela announce a presidential election before 2027?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Vivek Ramaswamy win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-vivek-ramaswamy-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Vivek Ramaswamy win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-vivek-ramaswamy-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will Venezuela announce a presidential election before 2027?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Greg Abbott win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-greg-abbott-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Greg Abbott win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-greg-abbott-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will Venezuela announce a presidential election before 2027?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will LeBron James win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-lebron-james-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will LeBron James win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-lebron-james-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will Venezuela announce a presidential election before 2027?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Kim Kardashian win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-kim-kardashian-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Kim Kardashian win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-kim-kardashian-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will Venezuela announce a presidential election before 2027?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Eric Trump win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-eric-trump-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Eric Trump win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-eric-trump-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will Venezuela announce a presidential election before 2027?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Pete Hegseth win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-pete-hegseth-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Pete Hegseth win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-pete-hegseth-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will Venezuela announce a presidential election before 2027?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Jalen Brunson win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-jalen-brunson-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Jalen Brunson win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-jalen-brunson-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will Venezuela announce a presidential election before 2027?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Abigail Spanberger win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-abigail-spanberger-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Abigail Spanberger win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-abigail-spanberger-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will Venezuela announce a presidential election before 2027?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Hakeem Jeffries win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-hakeem-jeffries-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Hakeem Jeffries win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-hakeem-jeffries-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will Venezuela announce a presidential election before 2027?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Stephen Smith win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-stephen-smith-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Stephen Smith win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-stephen-smith-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will Venezuela announce a presidential election before 2027?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Tulsi Gabbard win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-tulsi-gabbard-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Tulsi Gabbard win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-tulsi-gabbard-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will Venezuela announce a presidential election before 2027?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Tim Walz win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-tim-walz-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Tim Walz win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-tim-walz-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will Venezuela announce a presidential election before 2027?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Vivek Ramaswamy win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-vivek-ramaswamy-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Vivek Ramaswamy win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-vivek-ramaswamy-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will Venezuela announce a presidential election before 2027?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Greg Abbott win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-greg-abbott-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Greg Abbott win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-greg-abbott-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will Venezuela announce a presidential election before 2027?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will LeBron James win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-lebron-james-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will LeBron James win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-lebron-james-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will Venezuela announce a presidential election before 2027?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Kim Kardashian win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-kim-kardashian-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Kim Kardashian win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-kim-kardashian-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will Venezuela announce a presidential election before 2027?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Eric Trump win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-eric-trump-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Eric Trump win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-eric-trump-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will Venezuela announce a presidential election before 2027?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Pete Hegseth win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-pete-hegseth-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Pete Hegseth win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-pete-hegseth-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will Venezuela announce a presidential election before 2027?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Jalen Brunson win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-jalen-brunson-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Jalen Brunson win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-jalen-brunson-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will Venezuela announce a presidential election before 2027?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Abigail Spanberger win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-abigail-spanberger-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Abigail Spanberger win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-abigail-spanberger-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will Venezuela announce a presidential election before 2027?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Hakeem Jeffries win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-hakeem-jeffries-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Hakeem Jeffries win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-hakeem-jeffries-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will Venezuela announce a presidential election before 2027?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Stephen Smith win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-stephen-smith-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Stephen Smith win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-stephen-smith-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will Venezuela announce a presidential election before 2027?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-02T21:56:56.074707+00:00"
+    }
+  ]
 }
