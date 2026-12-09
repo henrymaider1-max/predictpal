@@ -125,6 +125,20 @@
       "pro_money": false,
       "status": "open",
       "placed_at": "2026-11-05T23:50:12.053674+00:00"
+    },
+    {
+      "id": "trade-10",
+      "market_id": "559711",
+      "platform": "Polymarket",
+      "title": "Will Hasan Piker win the 2028 Democratic presidential nomination?",
+      "side": "YES",
+      "market_prob": 0.0005,
+      "true_prob_estimate": 0.0754,
+      "edge": 0.0749,
+      "bet_amount": 3218.31,
+      "pro_money": false,
+      "status": "open",
+      "placed_at": "2026-12-09T02:30:24.435644+00:00"
     }
   ]
 }
