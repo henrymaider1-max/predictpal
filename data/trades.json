@@ -139,6 +139,20 @@
       "pro_money": false,
       "status": "open",
       "placed_at": "2026-12-09T02:30:24.435644+00:00"
+    },
+    {
+      "id": "trade-11",
+      "market_id": "559712",
+      "platform": "Polymarket",
+      "title": "Will Annie Andrews win the 2028 Democratic presidential nomination?",
+      "side": "YES",
+      "market_prob": 0.0005,
+      "true_prob_estimate": 0.0754,
+      "edge": 0.0749,
+      "bet_amount": 3050.53,
+      "pro_money": false,
+      "status": "open",
+      "placed_at": "2026-12-10T21:55:32.336991+00:00"
     }
   ]
 }
