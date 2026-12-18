@@ -1,21 +1,581 @@
 {
-  "updated_at": "2026-12-18T00:01:14.785584+00:00",
+  "updated_at": "2026-12-18T05:00:55.761658+00:00",
   "opportunities": [
     {
       "market_a": {
         "platform": "Polymarket",
-        "title": "Will Stephen Smith win the 2028 US Presidential Election?",
+        "title": "Will Tim Walz win the 2028 Democratic presidential nomination?",
         "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-stephen-smith-win-the-2028-us-presidential-election"
+        "url": "https://polymarket.com/event/will-tim-walz-win-the-2028-democratic-presidential-nomination-475"
       },
       "market_b": {
         "platform": "Metaculus",
-        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
         "prob_yes": 0.5,
         "url": "https://www.metaculus.com"
       },
       "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Tim Walz win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-tim-walz-win-the-2028-democratic-presidential-nomination-475"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will John Fetterman win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-john-fetterman-win-the-2028-democratic-presidential-nomination-941"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will John Fetterman win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-john-fetterman-win-the-2028-democratic-presidential-nomination-941"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Liz Cheney win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-liz-cheney-win-the-2028-democratic-presidential-nomination-551"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Liz Cheney win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-liz-cheney-win-the-2028-democratic-presidential-nomination-551"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Phil Murphy win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-phil-murphy-win-the-2028-democratic-presidential-nomination-611"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Phil Murphy win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-phil-murphy-win-the-2028-democratic-presidential-nomination-611"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will LeBron James win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-lebron-james-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will LeBron James win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-lebron-james-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will George Clooney win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-george-clooney-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will George Clooney win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-george-clooney-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Oprah Winfrey win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-oprah-winfrey-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Oprah Winfrey win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-oprah-winfrey-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Andrew Yang win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-andrew-yang-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Andrew Yang win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-andrew-yang-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Beto O\u2019Rourke win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-beto-orourke-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Beto O\u2019Rourke win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-beto-orourke-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Kim Kardashian win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-kim-kardashian-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Kim Kardashian win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-kim-kardashian-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Graham Platner win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-graham-platner-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Graham Platner win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-graham-platner-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Hakeem Jeffries win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-hakeem-jeffries-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Hakeem Jeffries win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-hakeem-jeffries-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Adam Schiff win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-adam-schiff-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Adam Schiff win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-adam-schiff-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Alex Padilla win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-alex-padilla-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Alex Padilla win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-alex-padilla-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Adam Hamilton win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-adam-hamilton-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Adam Hamilton win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-adam-hamilton-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Rob Sand win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-rob-sand-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Rob Sand win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-rob-sand-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Hasan Piker win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-hasan-piker-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Hasan Piker win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-hasan-piker-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Annie Andrews win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-annie-andrews-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Annie Andrews win the 2028 Democratic presidential nomination?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-annie-andrews-win-the-2028-democratic-presidential-nomination"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
     },
     {
       "market_a": {
@@ -26,300 +586,12 @@
       },
       "market_b": {
         "platform": "Metaculus",
-        "title": "Will Venezuela announce a presidential election before 2027?",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
         "prob_yes": 0.5,
         "url": "https://www.metaculus.com"
       },
       "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Tulsi Gabbard win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-tulsi-gabbard-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Tulsi Gabbard win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-tulsi-gabbard-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will Venezuela announce a presidential election before 2027?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Tim Walz win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-tim-walz-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Tim Walz win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-tim-walz-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will Venezuela announce a presidential election before 2027?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Vivek Ramaswamy win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-vivek-ramaswamy-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Vivek Ramaswamy win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-vivek-ramaswamy-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will Venezuela announce a presidential election before 2027?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Greg Abbott win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-greg-abbott-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Greg Abbott win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-greg-abbott-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will Venezuela announce a presidential election before 2027?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will LeBron James win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-lebron-james-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will LeBron James win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-lebron-james-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will Venezuela announce a presidential election before 2027?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Kim Kardashian win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-kim-kardashian-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Kim Kardashian win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-kim-kardashian-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will Venezuela announce a presidential election before 2027?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Eric Trump win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-eric-trump-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Eric Trump win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-eric-trump-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will Venezuela announce a presidential election before 2027?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Pete Hegseth win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-pete-hegseth-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Pete Hegseth win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-pete-hegseth-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will Venezuela announce a presidential election before 2027?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Jalen Brunson win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-jalen-brunson-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Jalen Brunson win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-jalen-brunson-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will Venezuela announce a presidential election before 2027?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
     },
     {
       "market_a": {
@@ -330,316 +602,12 @@
       },
       "market_b": {
         "platform": "Metaculus",
-        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
         "prob_yes": 0.5,
         "url": "https://www.metaculus.com"
       },
       "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Stephen Smith win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-stephen-smith-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will Venezuela announce a presidential election before 2027?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Tulsi Gabbard win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-tulsi-gabbard-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Tulsi Gabbard win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-tulsi-gabbard-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will Venezuela announce a presidential election before 2027?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Tim Walz win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-tim-walz-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Tim Walz win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-tim-walz-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will Venezuela announce a presidential election before 2027?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Vivek Ramaswamy win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-vivek-ramaswamy-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Vivek Ramaswamy win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-vivek-ramaswamy-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will Venezuela announce a presidential election before 2027?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Greg Abbott win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-greg-abbott-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Greg Abbott win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-greg-abbott-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will Venezuela announce a presidential election before 2027?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will LeBron James win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-lebron-james-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will LeBron James win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-lebron-james-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will Venezuela announce a presidential election before 2027?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Kim Kardashian win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-kim-kardashian-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Kim Kardashian win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-kim-kardashian-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will Venezuela announce a presidential election before 2027?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Eric Trump win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-eric-trump-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Eric Trump win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-eric-trump-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will Venezuela announce a presidential election before 2027?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Pete Hegseth win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-pete-hegseth-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Pete Hegseth win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-pete-hegseth-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will Venezuela announce a presidential election before 2027?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Jalen Brunson win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-jalen-brunson-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Jalen Brunson win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-jalen-brunson-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will Venezuela announce a presidential election before 2027?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
     },
     {
       "market_a": {
@@ -655,7 +623,7 @@
         "url": "https://www.metaculus.com"
       },
       "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
     },
     {
       "market_a": {
@@ -671,7 +639,39 @@
         "url": "https://www.metaculus.com"
       },
       "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Tulsi Gabbard win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-tulsi-gabbard-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Tulsi Gabbard win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-tulsi-gabbard-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
     },
     {
       "market_a": {
@@ -687,7 +687,7 @@
         "url": "https://www.metaculus.com"
       },
       "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
     },
     {
       "market_a": {
@@ -703,7 +703,39 @@
         "url": "https://www.metaculus.com"
       },
       "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Tim Walz win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-tim-walz-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
+    },
+    {
+      "market_a": {
+        "platform": "Polymarket",
+        "title": "Will Tim Walz win the 2028 US Presidential Election?",
+        "prob_yes": 0.0005,
+        "url": "https://polymarket.com/event/will-tim-walz-win-the-2028-us-presidential-election"
+      },
+      "market_b": {
+        "platform": "Metaculus",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
+        "prob_yes": 0.5,
+        "url": "https://www.metaculus.com"
+      },
+      "prob_diff": 0.4995,
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
     },
     {
       "market_a": {
@@ -719,7 +751,7 @@
         "url": "https://www.metaculus.com"
       },
       "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
     },
     {
       "market_a": {
@@ -735,7 +767,7 @@
         "url": "https://www.metaculus.com"
       },
       "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
     },
     {
       "market_a": {
@@ -746,12 +778,12 @@
       },
       "market_b": {
         "platform": "Metaculus",
-        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
         "prob_yes": 0.5,
         "url": "https://www.metaculus.com"
       },
       "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
     },
     {
       "market_a": {
@@ -762,44 +794,12 @@
       },
       "market_b": {
         "platform": "Metaculus",
-        "title": "Will Venezuela announce a presidential election before 2027?",
+        "title": "Will anyone other than the Democratic or Republican nominee win a state in the 2028 US presidential election?",
         "prob_yes": 0.5,
         "url": "https://www.metaculus.com"
       },
       "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Greg Abbott win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-greg-abbott-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will the National Popular Vote Interstate Compact govern the 2028 US presidential election?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
-    },
-    {
-      "market_a": {
-        "platform": "Polymarket",
-        "title": "Will Greg Abbott win the 2028 US Presidential Election?",
-        "prob_yes": 0.0005,
-        "url": "https://polymarket.com/event/will-greg-abbott-win-the-2028-us-presidential-election"
-      },
-      "market_b": {
-        "platform": "Metaculus",
-        "title": "Will Venezuela announce a presidential election before 2027?",
-        "prob_yes": 0.5,
-        "url": "https://www.metaculus.com"
-      },
-      "prob_diff": 0.4995,
-      "detected_at": "2026-12-18T00:01:14.785584+00:00"
+      "detected_at": "2026-12-18T05:00:55.761658+00:00"
     }
   ]
 }
